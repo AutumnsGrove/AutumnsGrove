@@ -26,13 +26,13 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🌲 [Lattice](https://github.com/AutumnsGrove/Lattice)
+### <img src="https://raw.githubusercontent.com/AutumnsGrove/Lattice/main/libs/engine/static/icon-192.png" width="28" height="28" alt=""> [Lattice](https://github.com/AutumnsGrove/Lattice)
 The platform behind [Grove](https://grove.place): blogs, community, auth, storage, and theming for a quieter corner of the internet. A TypeScript monorepo on Cloudflare's edge.
 
 </td>
 <td width="50%" valign="top">
 
-### ⭐ [Polaris](https://github.com/AutumnsGrove/Polaris)
+### <img src="https://raw.githubusercontent.com/AutumnsGrove/Polaris/main/web/static/icon-192.png" width="28" height="28" alt=""> [Polaris](https://github.com/AutumnsGrove/Polaris)
 A private, self-hosted AI assistant that searches the web through your own SearXNG instance. One Go binary, cited answers, no per-query cost.
 
 </td>
@@ -40,7 +40,7 @@ A private, self-hosted AI assistant that searches the web through your own SearX
 <tr>
 <td width="50%" valign="top">
 
-### 💫 [Nova](https://github.com/AutumnsGrove/nova)
+### <img src="https://raw.githubusercontent.com/AutumnsGrove/nova/main/assets/logo/nova-icon.svg" width="28" height="28" alt=""> [Nova](https://github.com/AutumnsGrove/nova)
 A minimal, pi-inspired agent harness in Go. One binary that runs as a coding agent in the terminal, a headless tool for scripts and CI, a GitHub Action, an HTTP backend, or a library you can embed — the quiet core behind her-go, Polaris, Ivy, Harbor, and Sepia.
 
 </td>
@@ -54,13 +54,13 @@ A small, portable agent core, sister to Nova: ask the model what to do, run a to
 <tr>
 <td width="50%" valign="top">
 
-### 🚪 [Meridian](https://github.com/AutumnsGrove/Meridian)
+### <img src="https://raw.githubusercontent.com/AutumnsGrove/Meridian/main/web/static/icon-192.png" width="28" height="28" alt=""> [Meridian](https://github.com/AutumnsGrove/Meridian)
 The front door to the homelab: one page that links to every self-hosted service, shows whether each one is up, and restarts, updates or stops it from a phone. A Go binary with an embedded SvelteKit front end, a second root-owned binary on the host, and no auth — the tailnet is the access control.
 
 </td>
 <td width="50%" valign="top">
 
-### ⚓ [Harbor](https://github.com/AutumnsGrove/Harbor)
+### <img src="https://raw.githubusercontent.com/AutumnsGrove/Harbor/main/web/static/icon-192.png" width="28" height="28" alt=""> [Harbor](https://github.com/AutumnsGrove/Harbor)
 A save-anything library for one person, built to replace a Raindrop Pro and mymind subscription with something owned outright. The save path must never fail; everything else is enrichment an agent can add later. Go, embedded SvelteKit, SQLite, and all AI through Nova.
 
 </td>
@@ -68,7 +68,7 @@ A save-anything library for one person, built to replace a Raindrop Pro and mymi
 <tr>
 <td width="50%" valign="top">
 
-### 🖋️ [Sepia](https://github.com/AutumnsGrove/Sepia)
+### <img src="https://raw.githubusercontent.com/AutumnsGrove/Sepia/main/web/static/icon-192.png" width="28" height="28" alt=""> [Sepia](https://github.com/AutumnsGrove/Sepia)
 One private place to review any medium — films, TV, books, games, albums, podcasts, theatre. Type what you thought the way you actually talk, and an agent — through Nova — pulls the title, the year, the creators, and the cover, then asks the handful of questions that turn a paragraph of enthusiasm into a review worth keeping.
 
 </td>
@@ -82,13 +82,13 @@ A privacy-first AI companion with multi-agent memory, mood tracking, and an evol
 <tr>
 <td width="50%" valign="top">
 
-### 🎨 [pixelsort-go](https://github.com/AutumnsGrove/pixelsort-go)
+### <img src="https://raw.githubusercontent.com/AutumnsGrove/pixelsort-go/main/web/static/icon-192.png" width="28" height="28" alt=""> [pixelsort-go](https://github.com/AutumnsGrove/pixelsort-go)
 A pixel sorter you can watch, live in the browser and along any angle. The engine is Go compiled to WebAssembly, with a SvelteKit studio that exports the process as a GIF, APNG, MP4 or WebM. A ground-up rewrite of the [original Python Pixelsorting](https://github.com/AutumnsGrove/Pixelsorting), which stays as an archive.
 
 </td>
 <td width="50%" valign="top">
 
-### 🌿 [Ivy](https://github.com/AutumnsGrove/Ivy)
+### <img src="https://raw.githubusercontent.com/AutumnsGrove/ivy/main/web/static/icon-192.png" width="28" height="28" alt=""> [Ivy](https://github.com/AutumnsGrove/Ivy)
 A self-hosted web mail client for one person: a single Go binary with an embedded SvelteKit frontend that mirrors your IMAP/SMTP mailbox into SQLite for fast search, tags, rules, and careful LLM features. It treats email as hostile, never erases anything, and runs on a small board you reach from your phone over Tailscale.
 
 </td>
@@ -96,7 +96,7 @@ A self-hosted web mail client for one person: a single Go binary with an embedde
 <tr>
 <td width="50%" valign="top">
 
-### ⛏️ [outpost](https://github.com/AutumnsGrove/outpost)
+### <img src="https://raw.githubusercontent.com/AutumnsGrove/outpost/main/web/static/icon-192.png" width="28" height="28" alt=""> [outpost](https://github.com/AutumnsGrove/outpost)
 A Minecraft server that exists only while you are playing on it. `outpost start` rents a Hetzner VPS, restores the world from R2, and points DNS at it; when everyone has logged off it saves the world, ships it back, and deletes the server. A two-hour session costs about two cents.
 
 </td>
