@@ -113,7 +113,7 @@ A book that reads to you, and shows you where it is. Anything you are reading be
 </td>
 <td width="50%" valign="top">
 
-### 📓 [Inky Letters](https://github.com/AutumnsGrove/ink)
+### <img src="https://raw.githubusercontent.com/AutumnsGrove/ink/main/web/static/icon-192.png" width="28" height="28" alt=""> [Inky Letters](https://github.com/AutumnsGrove/ink)
 A personal markdown notebook with only the good parts: live-preview writing, wikilinks and backlinks, tags, full-text search, daily notes, and a force-directed graph. Offline-first, with its own sync engine — one Go binary with an embedded SvelteKit PWA.
 
 </td>
