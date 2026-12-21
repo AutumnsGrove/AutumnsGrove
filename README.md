@@ -104,6 +104,20 @@ A Minecraft server that exists only while you are playing on it. `outpost start`
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### <img src="https://raw.githubusercontent.com/AutumnsGrove/Glimmer/main/web/static/icon-192.png" width="28" height="28" alt=""> [Glimmer](https://github.com/AutumnsGrove/Glimmer)
+A book that reads to you, and shows you where it is. Anything you are reading becomes clean text, narrated in a voice you chose, with a highlight moving over each word as the audio plays so you can read and listen at the same time. One library, one reader, on a small box in the corner.
+
+</td>
+<td width="50%" valign="top">
+
+### 📓 [Inky Letters](https://github.com/AutumnsGrove/ink)
+A personal markdown notebook with only the good parts: live-preview writing, wikilinks and backlinks, tags, full-text search, daily notes, and a force-directed graph. Offline-first, with its own sync engine — one Go binary with an embedded SvelteKit PWA.
+
+</td>
+</tr>
 </table>
 
 **Also:** [Forage](https://domains.grove.place) (fast domain discovery) · [AmberSync](https://github.com/AutumnsGrove/AmberSync) (Obsidian-style sync on Cloudflare primitives) · [Mycelium](https://github.com/AutumnsGrove/Mycelium) (an MCP server for the Grove ecosystem) · [Warbler](https://github.com/AutumnsGrove/Warbler) (self-hosted voice training) · [Coffer](https://github.com/AutumnsGrove/Coffer) (CSV-first personal finance) · [Nook](https://github.com/AutumnsGrove/Nook) (videos for close friends) · [Verge](https://github.com/AutumnsGrove/verge) (hourly VMs for coding agents) · [Shutter](https://github.com/AutumnsGrove/Shutter) (web content distillation)
